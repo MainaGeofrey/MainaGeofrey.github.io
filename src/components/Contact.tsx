@@ -18,33 +18,26 @@ const Contact = () => {
           
           <div className="flex flex-wrap justify-center gap-4 mb-16">
             <a 
-              href="mailto:your.email@example.com"
+              href="https://github.com/MainaGeofrey"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center gap-3 px-6 py-4 rounded-xl bg-card border border-border transition-all hover:border-primary/30 hover:shadow-[0_0_30px_hsl(187_92%_52%/0.15)]"
             >
               <Mail className="w-5 h-5 text-primary" />
-              <span className="text-foreground font-medium">your.email@example.com</span>
+              <span className="text-foreground font-medium">github.com/MainaGeofrey</span>
               <ExternalLink className="w-4 h-4 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity" />
             </a>
           </div>
           
           <div className="flex justify-center gap-6">
             <a 
-              href="https://github.com/yourusername"
+              href="https://github.com/MainaGeofrey"
               target="_blank"
               rel="noopener noreferrer"
               className="group w-14 h-14 rounded-xl bg-card border border-border flex items-center justify-center transition-all hover:border-primary/50 hover:shadow-[0_0_20px_hsl(187_92%_52%/0.2)]"
               aria-label="GitHub"
             >
               <Github className="w-6 h-6 text-muted-foreground group-hover:text-primary transition-colors" />
-            </a>
-            <a 
-              href="https://linkedin.com/in/yourusername"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group w-14 h-14 rounded-xl bg-card border border-border flex items-center justify-center transition-all hover:border-primary/50 hover:shadow-[0_0_20px_hsl(187_92%_52%/0.2)]"
-              aria-label="LinkedIn"
-            >
-              <Linkedin className="w-6 h-6 text-muted-foreground group-hover:text-primary transition-colors" />
             </a>
           </div>
         </div>
