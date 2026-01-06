@@ -34,7 +34,7 @@ const Hero = () => {
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 opacity-0 animate-fade-in-up stagger-1">
             <span className="text-foreground">Hi, I'm </span>
-            <span className="text-gradient">Your Name</span>
+            <span className="text-gradient">Geofrey Maina</span>
           </h1>
           
           <div className="h-12 md:h-16 mb-8 opacity-0 animate-fade-in-up stagger-2">

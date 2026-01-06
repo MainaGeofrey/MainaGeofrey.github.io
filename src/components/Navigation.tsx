@@ -45,7 +45,7 @@ const Navigation = () => {
               </a>
             ))}
             <a 
-              href="https://github.com/yourusername"
+              href="https://github.com/MainaGeofrey"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium transition-all hover:shadow-[0_0_20px_hsl(187_92%_52%/0.3)]"
@@ -78,7 +78,7 @@ const Navigation = () => {
               </a>
             ))}
             <a 
-              href="https://github.com/yourusername"
+              href="https://github.com/MainaGeofrey"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block mt-4 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium"
